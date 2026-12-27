@@ -53,7 +53,7 @@
     "dependencies": {
         "@namecheap/webpack-inject-plugin": "^2.0.1",
         "avsc": "^5.7.9",
-        "axios": "^1.21.0",
+        "axios": "^1.22.0",
         "memoizee": "^0.4.17",
         "url-join": "^6.0.0"
     },
